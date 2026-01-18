@@ -1,4 +1,4 @@
-package codingbat;
+package codingbat.W1.w1;
 
 public class String1 {
     public boolean sleepIn(boolean weekday, boolean vacation) {
